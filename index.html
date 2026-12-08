@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Undangan Pernikahan Hadi & Gloria</title>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Undangan Pernikahan Hadi & Gloria">
+  <meta property="og:description" content="Dengan penuh sukacita, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan menjadi bagian dari hari bahagia kami. Kamis, 24 Desember 2026, pukul 10.30 WIB, Gereja REC Nginden, Surabaya.">
+  <meta property="og:image" content="https://drive.google.com/thumbnail?id=1xl7MDiVE24qM4QO2uQYAQDYo0_BjQVl2&sz=w1200">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="description" content="Undangan pernikahan Hadi & Gloria, Kamis 24 Desember 2026.">
+
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #171313;
+      color: #f5dfae;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .card {
+      max-width: 500px;
+      margin: auto;
+      padding: 25px;
+      border: 1px solid #c9a45c;
+      border-radius: 12px;
+    }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      color: #f5dfae;
+      border: 1px solid #c9a45c;
+      border-radius: 30px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h2>Hadi & Gloria</h2>
+    <p>Dengan penuh sukacita, kami mengundang Anda untuk hadir dalam hari bahagia kami.</p>
+    <p>Kamis, 24 Desember 2026</p>
+    <p>Pukul 10.30 WIB</p>
+    <p>Gereja REC Nginden, Surabaya</p>
+    <a id="openInvitation" href="#">Buka Undangan</a>
+  </div>
+
+  <script>
+    const guest = new URLSearchParams(window.location.search).get("to");
+
+    const invitationBase =
+      "https://script.google.com/macros/s/AKfycby4L0nW0XV8ydB28w9URO9Kj-cnOaAOVYN-Jrkq0H1UV2Jc4VqwwNj5JQobq1AkX-TV/exec";
+
+    const invitationUrl = invitationBase +
+      (guest ? "?to=" + encodeURIComponent(guest) : "");
+
+    document.getElementById("openInvitation").href = invitationUrl;
+
+    if (guest) {
+      window.location.replace(invitationUrl);
+    }
+  </script>
+</body>
+</html>
